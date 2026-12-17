@@ -104,4 +104,4 @@ Citation metadata is supplied in `CITATION.cff`; an archival DOI can be added af
 
 ## Archived version
 
-Version 1.0.0: https://doi.org/v1.0.1
+Version 1.0.0: https://doi.org/10.5281/zenodo.25338126
