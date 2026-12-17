@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite the archived release of StudyTrack."
+type: software
+title: "StudyTrack 学习任务管理器"
+authors:
+  - name: "Yasser 叶健"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/YASSER-29/studytrack"
+url: "https://yasser-29.github.io/studytrack/"
+abstract: "A bilingual Python command-line study planner with JSON persistence, regression tests, cross-platform automated checks and a static sample dashboard."
