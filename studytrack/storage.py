@@ -73,7 +73,7 @@ class TaskStore:
             raise ValueError('Title must not be empty.')
         due = validate_due(due)
         data = self._load()
-        task_id = max((task['id'] for task in data['tasks']), default=0) + 1
+        task_id = data['next_id']
         task = {'id': task_id, 'title': title.strip(), 'subject': subject.strip() or 'General',
                 'due': due, 'done': False}
         data['tasks'].append(task)
