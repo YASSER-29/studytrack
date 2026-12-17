@@ -10,4 +10,4 @@ repository-code: "https://github.com/YASSER-29/studytrack"
 url: "https://yasser-29.github.io/studytrack/"
 abstract: "A bilingual Python command-line study planner with JSON persistence, regression tests, cross-platform automated checks and a static sample dashboard."
 
-doi: "v1.0.1"
+doi: "10.5281/zenodo.25338126"
