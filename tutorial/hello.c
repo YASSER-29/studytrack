@@ -2,6 +2,6 @@
 
 int main(void)
 {
-    printf("Hello from Yasser\n");
+    printf("StudyTrack preparation complete\n");
     return 0;
 }
