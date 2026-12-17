@@ -101,3 +101,7 @@ partially written files; simultaneous writers are not coordinated by a database 
 
 Original project code and documentation use the MIT License. See `LICENSE`.
 Citation metadata is supplied in `CITATION.cff`; an archival DOI can be added after publication.
+
+## Archived version
+
+Version 1.0.0: https://doi.org/v1.0.1
