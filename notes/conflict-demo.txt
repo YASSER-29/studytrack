@@ -1,1 +1,1 @@
-Workflow: initial draft
+Workflow: use focused commits
