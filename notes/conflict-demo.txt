@@ -1,1 +1,1 @@
-Workflow: run automated tests
+Workflow: use focused commits and run automated tests
