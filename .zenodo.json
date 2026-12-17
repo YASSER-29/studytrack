@@ -1,0 +1,18 @@
+{
+  "title": "StudyTrack 学习任务管理器",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Yasser 叶健"
+    }
+  ],
+  "description": "A bilingual Python command-line study planner with persistent task storage, automated tests and a static sample dashboard.",
+  "license": "MIT",
+  "version": "1.0.0",
+  "keywords": [
+    "Python",
+    "Git",
+    "education",
+    "task management"
+  ]
+}
