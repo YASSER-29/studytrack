@@ -1,1 +1,1 @@
-Workflow: initial draft
+Workflow: run automated tests
